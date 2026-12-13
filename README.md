@@ -9,6 +9,8 @@ de cada entrenamiento, con navegación implementada con **React Router**
 (paquete `react-router`, que desde la versión 7 reúne las APIs de
 `react-router` y `react-router-dom`).
 
+**Demo en vivo:** https://pipolio1.github.io/Exp3_S8_Felipe_Gennari_Fitness/
+
 ## Características
 
 - **API REST mock** (`GET /api/entrenamientos`): lista los entrenamientos
