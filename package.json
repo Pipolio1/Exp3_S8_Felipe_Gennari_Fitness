@@ -13,7 +13,7 @@
     "dev:e2e": "vite --mode e2e",
     "test:e2e": "node scripts/cypress-e2e.mjs run",
     "test:e2e:open": "node scripts/cypress-e2e.mjs open",
-    "deploy": "npm run build && gh-pages -d dist"
+    "deploy": "npm run build && gh-pages -d dist --dotfiles"
   },
   "dependencies": {
     "graphql": "^17.1.0",
